@@ -1,0 +1,11 @@
+ubl tarasım alanı 361021
+Invoice/Invoiceline/Item/Description
+%%SQL.select [dbo].[fn_renk_kirilimi] (BdnHar_VarBaglantiUId1) +' - '+ [dbo].[fn_renk_kirilimi] (BdnHar_VarBaglantiUId2) from STOK_HAREKETLERI inner join BEDEN_HAREKETLERI ON BdnHar_Har_uid=@SGuid%%
+
+
+e-fatura dizany
+
+<td id="lineTableTd">
+        <xsl:text>&#160;</xsl:text>
+        <xsl:value-of select="./cac:Item/cbc:Description"/>
+      </td>
